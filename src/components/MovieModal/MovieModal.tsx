@@ -48,7 +48,7 @@ export const MovieModal = ({ movie, onClose }: MovieModalProps) => {
         >
           <X size={20} />
         </button>
-        {movie.backdrop_path && (
+        {movie.backdrop_path !== null && (
           <img
             className={styles.image}
             src={`https://image.tmdb.org/t/p/original${movie.backdrop_path}`}

@@ -51,7 +51,7 @@ export function App() {
           <MovieGrid movies={movies} onSelect={selectMovie} />
         )}
       </main>
-      {selectedMovie && (
+      {selectedMovie !== null && (
         <MovieModal movie={selectedMovie} onClose={closeModal} />
       )}
       <Toaster />
